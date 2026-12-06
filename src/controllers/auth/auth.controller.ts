@@ -42,7 +42,7 @@ export async function meController(
 
     res.status(200).json({
       user: {
-        id: userResponse._id.toString(),
+        _id: userResponse._id.toString(),
         nome: userResponse.nome,
         isProfessor: userResponse.isProfessor,
         nivel: userResponse.nivel,

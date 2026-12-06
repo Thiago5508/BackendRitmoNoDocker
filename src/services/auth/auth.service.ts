@@ -46,7 +46,7 @@ export async function login(
   return {
     token,
     user: {
-      id: user._id.toString(),
+      _id: user._id.toString(),
       superiorId: user.superiorId?.toString() ?? null,
       empresaId: user.empresaId.toString(),
       nome: user.nome,
