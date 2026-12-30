@@ -57,7 +57,7 @@ export async function createUserController(
     const data = {
       ...req.body,
       empresaId: req.body.empresaId ?? req.user.empresaId,
-      superiorId: req.user.userId ?? null,
+      superiorId: req.body.superiorId === null? null : req.user.userId,
       isProfessor: req.body.isProfessor ?? false,
     };
 
